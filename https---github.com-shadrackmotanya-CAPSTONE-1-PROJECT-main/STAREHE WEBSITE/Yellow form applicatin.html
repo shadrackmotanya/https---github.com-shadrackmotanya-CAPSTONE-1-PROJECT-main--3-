@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yellow Form Application | Starehe Boys' Centre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="About.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="Essay and declaration.html">Admissions</a></li>
+            <li><a href="Yellow form applicatin.html">Yellow Form Application</a></li>
+            <li><a href="Essay and declaration.html">Essay & Declaration</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>STAREHE BOYS’ CENTRE & SCHOOL</h1>
+        <h2>APPLICATION FOR ADMISSION – YELLOW FORM</h2>
+        <p><strong>Admission Year:</strong> __________________________</p>
+        <hr>
+
+        <!-- Form Sections -->
+        <form class="yellow-form">
+
+            <!-- SECTION A -->
+            <h3>SECTION A: PERSONAL DETAILS OF APPLICANT</h3>
+            <label>Full Name:</label>
+            <input type="text" name="full_name" class="contact-input" required>
+
+            <label>KCPE Index Number:</label>
+            <input type="text" name="kcpe_index" class="contact-input" required>
+
+            <label>Birth Certificate / ID Number:</label>
+            <input type="text" name="id_number" class="contact-input" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" class="contact-input" required>
+
+            <label>Age:</label>
+            <input type="number" name="age" class="contact-input" required>
+
+            <label>Primary School Name:</label>
+            <input type="text" name="primary_school" class="contact-input" required>
+
+            <label>Primary School Code / UPI:</label>
+            <input type="text" name="school_code" class="contact-input" required>
+
+            <label>Home Address:</label>
+            <textarea name="home_address" rows="3" class="contact-input" required></textarea>
+
+            <label>County:</label>
+            <input type="text" name="county" class="contact-input" required>
+
+            <label>Sub-County:</label>
+            <input type="text" name="sub_county" class="contact-input" required>
+
+            <hr>
+
+            <!-- SECTION B -->
+            <h3>SECTION B: PARENT / GUARDIAN DETAILS</h3>
+            <label>Parent / Guardian Full Name:</label>
+            <input type="text" name="parent_name" class="contact-input" required>
+
+            <label>Relationship to Applicant:</label>
+            <input type="text" name="relationship" class="contact-input" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="parent_phone" class="contact-input" required>
+
+            <label>Email Address (if any):</label>
+            <input type="email" name="parent_email" class="contact-input">
+
+            <label>Postal Address:</label>
+            <textarea name="postal_address" rows="3" class="contact-input"></textarea>
+
+            <hr>
+
+            <!-- SECTION C -->
+            <h3>SECTION C: ACADEMIC INFORMATION</h3>
+            <label>KCPE Year:</label>
+            <input type="number" name="kcpe_year" class="contact-input" required>
+
+            <label>KCPE Score (if available):</label>
+            <input type="text" name="kcpe_score" class="contact-input">
+
+            <hr>
+
+            <!-- SECTION D -->
+            <h3>SECTION D: CATEGORY</h3>
+            <input type="radio" name="category" value="sponsored"> Sponsored (Need-based)<br>
+            <input type="radio" name="category" value="fee_paying"> Fee Paying<br><br>
+
+            <hr>
+
+            <!-- SECTION E -->
+            <h3>SECTION E: FAMILY & SOCIAL BACKGROUND</h3>
+            <label>Father’s Status:</label><br>
+            <input type="radio" name="father_status" value="alive"> Alive
+            <input type="radio" name="father_status" value="deceased"> Deceased
+            <input type="radio" name="father_status" value="unknown"> Unknown<br><br>
+
+            <label>Mother’s Status:</label><br>
+            <input type="radio" name="mother_status" value="alive"> Alive
+            <input type="radio" name="mother_status" value="deceased"> Deceased
+            <input type="radio" name="mother_status" value="unknown"> Unknown<br><br>
+
+            <label>Parent / Guardian Occupation:</label>
+            <input type="text" name="occupation" class="contact-input">
+
+            <label>Estimated Monthly Household Income:</label>
+            <input type="text" name="income" class="contact-input">
+
+            <label>Number of Dependants:</label>
+            <input type="number" name="dependants" class="contact-input">
+
+            <label>Reason for Applying to Starehe Boys’ Centre:</label>
+            <textarea name="reason_applying" rows="5" class="contact-input"></textarea>
+
+            <hr>
+
+            <!-- SECTION F -->
+            <h3>SECTION F: VERIFICATION</h3>
+            <p><strong>Local Chief / Assistant Chief</strong></p>
+            Name: _______________________ <br>
+            Signature: __________________ <br>
+            Stamp: ______________________ <br><br>
+
+            <p><strong>Minister of Religion</strong></p>
+            Name: _______________________ <br>
+            Signature: __________________ <br>
+            Stamp: ______________________ <br><br>
+
+            <p><strong>Primary School Headteacher</strong></p>
+            Name: _______________________ <br>
+            Signature: __________________ <br>
+            Stamp: ______________________ <br><br>
+
+            <hr>
+
+            <!-- SECTION G -->
+            <h3>SECTION G: DOCUMENTS ATTACHED</h3>
+            <input type="checkbox" name="doc_kjsea"> KJSEA Result Slip<br>
+            <input type="checkbox" name="doc_birth"> Birth Certificate / ID Copy<br>
+            <input type="checkbox" name="doc_leaving"> School Leaving Certificate<br>
+            <input type="checkbox" name="doc_income"> Proof of Income (if applicable)<br><br>
+
+            <hr>
+
+            <!-- SECTION H -->
+            <h3>SECTION H: DECLARATION</h3>
+            <p>I confirm that the information provided above is true and correct to the best of my knowledge.</p>
+
+            <label>Parent / Guardian Name:</label>
+            <input type="text" name="declaration_name" class="contact-input">
+
+            <label>Signature:</label>
+            <input type="text" name="declaration_signature" class="contact-input">
+
+            <label>Date:</label>
+            <input type="date" name="declaration_date" class="contact-input">
+
+            <hr>
+
+            <input type="submit" value="Submit Application" class="btn">
+        </form>
+    </main>
+
+</body>
+</html>
